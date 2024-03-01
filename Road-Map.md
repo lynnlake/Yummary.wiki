@@ -5,8 +5,8 @@ Backend
 
 
 Frontend-web
-0. Get familiar with ReactJS and Tailwind CSS.
 1. Prototype Design
+1. Get familiar with ReactJS and Tailwind CSS.
 2. Components Dev
 
 
