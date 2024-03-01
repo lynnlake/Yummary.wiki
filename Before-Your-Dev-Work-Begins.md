@@ -8,9 +8,10 @@ Fill in your name in the contributor file in the root directory, then submit the
 - Create your branch with a reasonable name to dev and create a merge request (pull request) after your dev work.
 - Update the dependency description file, such as requirements.txt, if you add/delete/update a module.
 
-## Get your task
+## Task and issue
 
-ONLY PICK TASKS FROM [THIS ISSUE](https://github.com/lynnlake/Yummary/issues/1)! Follow the instructions in the issue.
+- ONLY PICK TASKS FROM [THIS ISSUE](https://github.com/lynnlake/Yummary/issues/1)! Follow the instructions in the issue.
+- If you have a proposal or try to discuss a specific task, create a new issue. Close it after the task is done.
 
 ## Code rules
 
