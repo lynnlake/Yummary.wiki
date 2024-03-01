@@ -6,6 +6,7 @@ Fill in your name in the contributor file in the root directory, then submit the
 
 - All commit messages must be in English!
 - Create your branch with a reasonable name to dev and create a merge request (pull request) after your dev work.
+- Update the dependency description file, such as requirements.txt, if you add/delete/update a module.
 
 ## Get your task
 
