@@ -14,3 +14,7 @@ Frontend-web
 Frontend-bot
 1. telegram
 2. WhatsApp
+
+CI/CD
+1. Auto test for every commit in main
+2. Auto Deploy
