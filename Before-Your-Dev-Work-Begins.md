@@ -10,3 +10,9 @@ Fill in your name in the contributor file in the root directory, then submit the
 ## Get your task
 
 ONLY PICK TASKS FROM [THIS ISSUE](https://github.com/lynnlake/Yummary/issues/1)! Follow the instructions in the issue.
+
+## Code rules
+
+### Python
+
+- Do as [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html) told.
